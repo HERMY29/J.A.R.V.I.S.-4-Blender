@@ -10,7 +10,7 @@ import bpy
 
 
 LATEST_URL = (
-    "https://raw.githubusercontent.com/TU_USUARIO/J.A.R.V.I.S.-4-Blender/main/latest.json"
+    "https://raw.githubusercontent.com/HERMY29/J.A.R.V.I.S.-4-Blender/main/latest.json"
 )
 
 _PENDING_UPDATE = None
