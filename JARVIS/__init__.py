@@ -1,7 +1,7 @@
 bl_info = {
     "name": "JARVIS",
     "author": "Hermy",
-    "version": (1, 0, 0),
+    "version": (1, 0, 1),
     "blender": (4, 2, 0),
     "location": "View3D > Sidebar (N) > JARVIS",
     "description": "Herramientas de nombres, edición, organización y exportación por lotes.",
@@ -46,7 +46,7 @@ PREFIX_COLORS = {
     "BLK_": 'COLOR_01',  # rojo
     "HP_": 'COLOR_02',   # naranja
     "LP_": 'COLOR_03',   # amarillo
-    "UV_": 'COLOR_04',   # verde
+    "UV_": 'COLOR_03',   # verde
     "UN_": 'COLOR_08',   # café
     "TEX_": 'COLOR_05',  # azul
     "REF_": 'COLOR_07',  # rosa
